@@ -1,0 +1,44 @@
+name: chat_appp
+description: A real-time chat app built with Flutter, Riverpod & Firebase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Firebase
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  firebase_messaging: ^15.2.10
+  firebase_database: ^11.3.10
+
+  # Local notifications
+  flutter_local_notifications: ^17.1.2
+
+  # Local chat storage
+  hive_flutter: ^1.1.0
+
+  # Utils
+  intl: ^0.19.0
+  timeago: ^3.6.1
+  cached_network_image: ^3.3.1
+  google_fonts: ^6.2.1
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

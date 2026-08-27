@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "chat-app-sakina-2026",
+          "appId": "1:262095103683:android:360251b12a8a391d8fe476",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "chat-app-sakina-2026",
+          "configurations": {
+            "android": "1:262095103683:android:360251b12a8a391d8fe476",
+            "ios": "1:262095103683:ios:a68505f7f23fd5158fe476",
+            "macos": "1:262095103683:ios:a68505f7f23fd5158fe476",
+            "web": "1:262095103683:web:a3956dc6a0bb0eab8fe476",
+            "windows": "1:262095103683:web:ed06496cc24eb16b8fe476"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Firebase
+android/app/google-services.json
+
+# Local Android configuration
+android/local.properties
+
+# Gradle
+android/.gradle/
+
+# Flutter
+.dart_tool/
+build/
